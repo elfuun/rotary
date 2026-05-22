@@ -201,7 +201,7 @@ def table_deck(format_: str, dates: list, ranks: list = []):
     UI
 '''
 app_ui = ui.page_fluid(
-    ui.page_opts(title = "Rotary"),
+    ui.panel_title("Rotary", window_title = "Rotary"),
     ui.tags.style(".selectize-input {max-height: 100px; overflow-y: auto;}"),
     ui.navset_bar(
     ui.nav_panel("Master Duel", 
